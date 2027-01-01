@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="アプリ「Observatory」のリリースノート">
+  <title>リリースノート | Observatory</title>
+  <style>
+    :root { color-scheme: light; --text: #1a1a2e; --muted: #51566a; --accent: #1a1a2e; --border: #c8e4e2; --bg: #edf7f6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif; line-height: 1.9; }
+    main { max-width: 800px; margin: 48px auto; padding: 48px 52px; background: #fff; border: 1px solid var(--border); border-top: 5px solid #b6dddb; border-radius: 10px; }
+    .brand { margin: 0 0 8px; color: var(--accent); font-size: 0.88rem; font-weight: 700; letter-spacing: .09em; }
+    h1 { margin: 0 0 8px; font-size: 1.8rem; line-height: 1.45; letter-spacing: .02em; }
+    .updated { margin: 0 0 36px; color: var(--muted); font-size: .9rem; }
+    section { margin-top: 36px; }
+    h2 { margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid #b6dddb; font-size: 1.16rem; line-height: 1.6; }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 1.5em; }
+    li { padding-left: .15em; }
+    footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: .82rem; }
+    @media (max-width: 640px) { main { margin: 0; padding: 32px 22px 40px; border: 0; border-radius: 0; } h1 { font-size: 1.5rem; } section { margin-top: 30px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Observatory</p>
+      <h1>リリースノート</h1>
+      <p class="updated">最終更新日：2026年12月29日</p>
+    </header>
+
+    <section aria-labelledby="section-1">
+      <h2 id="section-1">vBeta 1.0</h2>
+      <p>2026/12/29リリース　クローズドテスト開始時点版</p>
+      <p>対応している婦人体温計：OMRON MC-652LC等OMRON connectからデータエクスポート可能な体温計</p>
+    </section>
+
+    <section aria-labelledby="section-2">
+      <h2 id="section-2">今後の実装予定</h2>
+      <p>今後対応予定のバグや機能改善は以下の通りです。</p>
+        <li>【バグ】端末がライトモードのときに時計表示が隠れてしまうバグへの対処</li>
+        <li>【改善】生理周期入力時の日付ハイフンを不要にする対応</li>
+    </section>
+
+    <footer>© rmfieldnotes</footer>
+  </main>
+</body>
+</html>
